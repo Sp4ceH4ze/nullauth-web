@@ -11,6 +11,9 @@ enableGitInfo = false
   ShowPostNavLinks = true
   defaultTheme = "dark"
 
+[params.theme]
+palette = "windows-95"
+
 [menu]
   [[menu.main]]
     name = "Tools"
