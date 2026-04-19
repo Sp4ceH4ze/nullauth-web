@@ -1,0 +1,26 @@
+baseURL = "https://null-authority.net.eu.org/"
+languageCode = "en-us"
+title = "Null Authority"
+theme = "risotto"
+enableRobotsTXT = true
+enableGitInfo = false
+
+[params]
+  description = "Tools, threat models, and tutorials for digital privacy"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  defaultTheme = "dark"
+
+[menu]
+  [[menu.main]]
+    name = "Tools"
+    url = "/tools/"
+    weight = 1
+  [[menu.main]]
+    name = "Threat Models"
+    url = "/threat-models/"
+    weight = 2
+  [[menu.main]]
+    name = "Tutorials"
+    url = "/tutorials/"
+    weight = 3
